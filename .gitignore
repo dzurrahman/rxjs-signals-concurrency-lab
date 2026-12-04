@@ -1,0 +1,30 @@
+# Dependensi dan hasil build
+purwarupa/node_modules/
+purwarupa/dist/
+purwarupa/.angular/
+**/.venv/
+**/__pycache__/
+
+# Berkas bantu LaTeX
+naskah-latex/*.aux
+naskah-latex/*.log
+naskah-latex/*.out
+naskah-latex/*.fls
+naskah-latex/*.synctex.gz
+naskah-latex/*.fdb_latexmk
+naskah/gambar/*.aux
+naskah/gambar/*.log
+
+# Arsip data yang tidak dipakai analisis akhir
+eksperimen/arsip/
+
+# PDF referensi (hak cipta penerbit)
+referensi/*.pdf
+
+# Naskah artikel tidak termasuk artefak perangkat lunak
+naskah/
+naskah-latex/
+
+# Dokumen dan referensi tidak termasuk artefak perangkat lunak
+referensi/
+eksperimen/*.md

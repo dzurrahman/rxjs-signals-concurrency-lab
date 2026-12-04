@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-12-03T10:09:51.199Z",
+  "cpu": "12th Gen Intel(R) Core(TM) i7-12650H",
+  "cpu_threads": 16,
+  "ram_gb": 16.4,
+  "os": "Linux 6.18.56-amd64-desktop-rolling (x64)",
+  "node": "v22.23.4",
+  "angular": "22.3.2",
+  "rxjs": "7.8.2",
+  "typescript": "6.0.3",
+  "ngrx_signals": "22.0.1",
+  "playwright": "1.65.2",
+  "browser": "Chromium 159.0.8154.6",
+  "headless": true,
+  "viewport": "1280x900",
+  "latency_ms": 250,
+  "failure_rate": 20,
+  "reps": 10,
+  "warmup": 1,
+  "observation_ms": 3000
+}
