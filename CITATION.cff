@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the accompanying article and this software release."
+title: "Prototipe dan Harness Eksperimen: Manajemen State Reaktif RxJS dan Angular Signals untuk Pengendalian Konkurensi Transaksi pada Aplikasi Web"
+type: software
+version: 1.0.0
+date-released: 2026-12-04
+doi: 10.5281/zenodo.24816088
+license: MIT
+url: "https://github.com/dzurrahman/rxjs-signals-concurrency-lab"
+authors:
+  - family-names: Ibrahim
+    given-names: Dzurrahman Roki Muhammad
+    affiliation: "Politeknik Al Hilal Internasional, Bandung"
+keywords:
+  - RxJS
+  - Angular Signals
+  - concurrency
+  - state management
+  - web application

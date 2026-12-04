@@ -1,0 +1,73 @@
+<header>
+  <div>
+    <h1>Lab Konkurensi Transaksi</h1>
+    <p class="sub">RxJS + Angular Signals · Angular 22 · zoneless · @ngrx/signals</p>
+  </div>
+  <div class="controls">
+    <label>Operator
+      <select id="mode" [ngModel]="mode()" (ngModelChange)="mode.set($event)">
+        @for (m of modes; track m.value) {
+          <option [value]="m.value">{{ m.label }} — {{ m.role }}</option>
+        }
+      </select>
+    </label>
+    <label>Latensi (ms)
+      <input id="latency" type="number" min="0" step="50"
+             [ngModel]="latency()" (ngModelChange)="latency.set(+$event)">
+    </label>
+    <label>Gagal (%)
+      <input id="failure" type="number" min="0" max="100" step="5"
+             [ngModel]="failure()" (ngModelChange)="failure.set(+$event)">
+    </label>
+    <button id="resetBtn" class="ghost" (click)="reset()">Reset</button>
+  </div>
+</header>
+
+<section class="cards">
+  <app-metric-card label="Klik" [value]="clicks()" />
+  <app-metric-card label="Permintaan" [value]="requests()" />
+  <app-metric-card label="Selesai" [value]="completed()" tone="ok" />
+  <app-metric-card label="Gagal" [value]="failed()" tone="bad" />
+  <app-metric-card label="Dibatalkan" [value]="cancelled()" tone="warn" />
+  <app-metric-card label="Tertunda" [value]="store.pending()" />
+</section>
+
+<section class="grid">
+  <div class="panel">
+    <h2>1. Submit pembayaran</h2>
+    <p class="hint">Peran <code>exhaustMap</code>: pemicu berulang diabaikan selama proses aktif.</p>
+    <input id="amount" type="number" [ngModel]="amount()" (ngModelChange)="amount.set(+$event)">
+    <button id="submitBtn" (click)="onSubmit()">Bayar</button>
+  </div>
+
+  <div class="panel">
+    <h2>2. Pencarian</h2>
+    <p class="hint">Peran <code>switchMap</code>: permintaan lama dibatalkan, hasil terbaru menang.</p>
+    <input id="query" type="text" placeholder="kata kunci"
+           [ngModel]="query()" (ngModelChange)="query.set($event)">
+    <button id="searchBtn" (click)="onSearch()">Cari</button>
+  </div>
+
+  <div class="panel">
+    <h2>3. Antrean sinkronisasi</h2>
+    <p class="hint">Peran <code>concatMap</code>: urutan terjaga, tidak ada yang hilang.</p>
+    <button id="syncBtn" (click)="onSync()">Kirim 5 sinkronisasi</button>
+  </div>
+
+  <div class="panel">
+    <h2>4. Tugas paralel</h2>
+    <p class="hint">Peran <code>mergeMap</code>: semua berjalan bersamaan.</p>
+    <button id="parallelBtn" (click)="onParallel()">Jalankan 10 tugas</button>
+  </div>
+</section>
+
+<section class="panel wide">
+  <h2>State terpusat (SignalStore)</h2>
+  <div class="kv">
+    <div><span>Kueri terakhir</span><code id="lastQuery">{{ store.lastQuery() || '—' }}</code></div>
+    <div><span>Hasil terakhir</span><code id="lastResult">{{ store.lastResult() || '—' }}</code></div>
+    <div><span>Urutan sinkronisasi</span><code id="syncOrder">{{ store.syncOrder().join(' → ') || '—' }}</code></div>
+  </div>
+
+  <app-transaction-table [items]="transactions()" />
+</section>

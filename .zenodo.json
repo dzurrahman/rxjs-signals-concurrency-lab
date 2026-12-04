@@ -1,0 +1,20 @@
+{
+  "title": "Prototipe dan Harness Eksperimen: Manajemen State Reaktif RxJS dan Angular Signals untuk Pengendalian Konkurensi Transaksi pada Aplikasi Web",
+  "description": "Prototipe Angular 22.3.2 dengan @ngrx/signals, harness Playwright, data eksperimen 5 kondisi x 4 skenario x 30 ulangan, dan skrip analisis untuk mengukur konsekuensi operator penggabungan RxJS (exhaustMap, switchMap, concatMap, mergeMap) terhadap konkurensi transaksi.",
+  "upload_type": "software",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ibrahim, Dzurrahman Roki Muhammad",
+      "affiliation": "Politeknik Al Hilal Internasional, Bandung"
+    }
+  ],
+  "keywords": [
+    "RxJS",
+    "Angular Signals",
+    "concurrency",
+    "state management",
+    "web application"
+  ],
+  "license": "MIT"
+}

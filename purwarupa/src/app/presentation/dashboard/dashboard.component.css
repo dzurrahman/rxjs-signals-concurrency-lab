@@ -1,0 +1,30 @@
+:host { display: block; }
+header { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between;
+         align-items: flex-end; margin-bottom: 20px; }
+h1 { margin: 0; font-size: 22px; letter-spacing: -.01em; }
+.sub { margin: 4px 0 0; color: #5b6675; font-size: 13px; }
+.controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; }
+label { display: flex; flex-direction: column; gap: 4px; font-size: 11px;
+        text-transform: uppercase; letter-spacing: .04em; color: #5b6675; }
+select, input { font: inherit; font-size: 13px; padding: 6px 8px; border: 1px solid #c9d1dc;
+                border-radius: 6px; background: #fff; min-width: 90px; }
+button { font: inherit; font-size: 13px; padding: 7px 14px; border-radius: 6px;
+         border: 1px solid #1f5d8f; background: #1f5d8f; color: #fff; cursor: pointer; }
+button:hover { background: #17496f; }
+button.ghost { background: #fff; color: #1f5d8f; }
+.cards { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; margin-bottom: 18px; }
+.grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.panel { background: #fff; border: 1px solid #dde3ea; border-radius: 8px; padding: 14px 16px; }
+.panel.wide { margin-top: 14px; }
+.panel h2 { margin: 0 0 6px; font-size: 15px; }
+.hint { margin: 0 0 10px; font-size: 12px; color: #6b7787; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px;
+       background: #eef2f6; padding: 1px 5px; border-radius: 4px; }
+.panel input { width: 130px; margin-right: 8px; }
+.kv { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 12px; }
+.kv div { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: #6b7787; }
+@media (max-width: 900px) {
+  .cards { grid-template-columns: repeat(3, 1fr); }
+  .grid { grid-template-columns: 1fr; }
+  .kv { grid-template-columns: 1fr; }
+}
