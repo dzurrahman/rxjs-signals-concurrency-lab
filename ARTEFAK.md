@@ -41,5 +41,4 @@ python ../eksperimen/analisis.py --input "../eksperimen/hasil-S*.csv" --out ../e
 
 ## Lisensi
 
-Belum ditetapkan. Pilih lisensi sebelum rilis (mis. MIT untuk kode, CC BY 4.0 untuk
-data).
+MIT — lihat [LICENSE](LICENSE).

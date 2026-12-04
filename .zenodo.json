@@ -14,5 +14,6 @@
     "concurrency",
     "state management",
     "web application"
-  ]
+  ],
+  "license": "MIT"
 }
