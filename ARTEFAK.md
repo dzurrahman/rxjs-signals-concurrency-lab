@@ -2,6 +2,8 @@
 
 Repositori: <https://github.com/dzurrahman/rxjs-signals-concurrency-lab>
 
+Arsip ber-DOI: **10.5281/zenodo.24816089** (versi v1.0.0)
+
 Repositori ini memuat **prototipe dan perangkat eksperimen** untuk mengukur
 konsekuensi operator penggabungan RxJS terhadap konkurensi transaksi. Naskah artikel
 tidak disertakan.

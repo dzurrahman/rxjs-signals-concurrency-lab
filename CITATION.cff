@@ -4,6 +4,8 @@ title: "Prototipe dan Harness Eksperimen: Manajemen State Reaktif RxJS dan Angul
 type: software
 version: 1.0.0
 date-released: 2026-12-04
+doi: 10.5281/zenodo.24816089
+url: "https://github.com/dzurrahman/rxjs-signals-concurrency-lab"
 authors:
   - family-names: Ibrahim
     given-names: Dzurrahman Roki Muhammad
